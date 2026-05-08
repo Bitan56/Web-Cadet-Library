@@ -4,7 +4,7 @@ import { NavLink} from 'react-router-dom'
 
 function Header(props) {
   return (
-    <div className='{props.pos} top-0 left-0 w-full flex justify-center py-[5px]'>
+    <div className='{props.pos} w-full flex justify-center py-[5px]'>
       <header className="text-gray-600 body-font bg-[white] rounded-[10px] w-[95%] shadow-xl border border-2 border-[#d2d1d125]">
         <div className="container mx-auto flex flex-wrap p-5 flex-col md:flex-row items-center">
           <NavLink to='/' className="flex title-font font-medium items-center text-gray-900 mb-4 md:mb-0">

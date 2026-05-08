@@ -8,11 +8,11 @@ import About from '../components/About'
 function Home() {
   return (
     <div>
-        <FrontPageBanner />
-        <Features />
-        <About />
-        <Footer />
-        <Header pos="fixed" />
+      <Header />
+      <FrontPageBanner />
+      <Features />
+      <About />
+      <Footer />
     </div>
   )
 }
