@@ -24,28 +24,28 @@ const books = [
 ]
 
 const listItems = books.map(book =>
-    <li key={book.id} className='relative w-full lg:w-[600px] flex border border-1 border-[#80808054] shadow-xl rounded-[20px] overflow-hidden'>
+    <a href={book.bookLink} key={book.id} className='relative w-full h-[150px] lg:w-[600px] flex border border-1 border-[#80808054] shadow-xl rounded-[20px] overflow-hidden'>
         <div className='h-[100%] aspect-[10/16] overflow-hidden shrink-0'>
             <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtWV0jlzs7uQXCZK2zwJ82lKpxISaQEUTwBg&s" className='h-[100%] opacity-[0.9]' alt="" />
         </div>
-        <div className=' shrink-0 flex flex-col gap-[20px] p-[10px] overflow-hidden'>
-            <p className='text-[22px] font-extrabold inline-block'>{book.name}</p>
-            <p className='inline-block font-serif tracking-[0.5px]'>{book.author}</p>
-            <p className='border border-2 border-[purple] text-[purple] rounded-[20px] text-center '>{book.Genre}</p>
-            <p>{book.description}</p>
+        <div className='shrink-0 flex flex-col gap-[20px] p-[10px] overflow-hidden items-start lg:items-center'>
+            <p className='text-[15px] font-extrabold'>{book.name.toUpperCase()}</p>
+            <p className=' font-serif text-[14px] tracking-[0.5px]'>{book.author.toUpperCase()}</p>
+            <p className='border border-2 border-[purple] text-[purple] rounded-[20px] text-center text-[15px] px-[5px] '>{book.Genre}</p>
+            {/* <p>{book.description}</p> */}
         </div>
-        <p className='absolute top-[10px] left-[10px] p-[5px] tracking-[2px] text-[purple] rounded-[5px] bg-[#ffffff96] w-fit'>{book.Type}</p>
-        <a href={book.bookLink} className='absolute left-[50px] bottom-[20px] px-[20px] py-[5px] backdrop-blur-2xl border border-2 border-[white] rounded-[20px] text-[white] '>Read Now</a>
-    </li>
+        <p className='absolute top-[10px] left-[10px] p-[5px] tracking-[2px] text-[purple] text-[10px] rounded-[5px] bg-[#ffffff96] w-fit'>{book.Type.toUpperCase()}</p>
+        {/* <a href={book.bookLink} className='absolute left-[5%] bottom-[20px] px-[20px] py-[5px] backdrop-blur-2xl border border-2 border-[white] rounded-[20px] text-[white] '>Read Now</a> */}
+    </a>
 );
 
 function LibraryBody() {
     return (
-        <div className='mt-[90px]'>
-            <ul className='flex flex-wrap gap-[40px] p-[30px]'>
+        <div className=''>
+            <div className='flex flex-wrap gap-[40px] p-[30px]'>
                 {/* Cards */}
                 {listItems}
-            </ul>
+            </div>
 
         </div>
     )

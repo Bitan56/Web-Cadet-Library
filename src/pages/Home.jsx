@@ -12,7 +12,7 @@ function Home() {
         <Features />
         <About />
         <Footer />
-        <Header />
+        <Header pos="fixed" />
     </div>
   )
 }
